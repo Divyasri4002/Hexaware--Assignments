@@ -1,0 +1,10 @@
+## Core Entity List
+| Entity | Key Attributes |
+| :--- | :--- | 
+| **Learner** | `learner_id`, `name`, `email` |
+| **Course** | `course_id`, `title`, `prerequisite` |
+| **Trainer** | `trainer_id`, `name`, `expertise` |
+| **Batch** | `batch_id`, `course_id`, `trainer_id`, `schedule` |
+| **Enrollment** | `enrollment_id`, `learner_id`, `batch_id` |
+| **Attendance** | `batch_id`, `daily_counts` | 
+| **Assessment** | `learner_id`, `course_id`, `score` | 

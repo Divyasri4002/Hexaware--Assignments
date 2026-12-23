@@ -1,0 +1,3 @@
+A training institute manually tracks its learners, courses, trainers, batches, enrollments, daily attendance, and assessment scores across scattered spreadsheets. 
+This causes duplicate learner entries, slow record searches, unverified course prerequisites, and delays in calculating batch attendance and top performers. 
+The institute needs a Python-based Training Management System (TMS) that stores records cleanly, prevents duplicate enrollments, checks course prerequisites, and analyzes attendance and assessment scores quickly.

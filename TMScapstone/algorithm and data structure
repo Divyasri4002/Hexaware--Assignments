@@ -1,0 +1,9 @@
+## Algorithm & Data-Structure Decision Table
+| TMS Feature / Task | Data Structure / Algorithm | Reason |
+| :--- | :--- | :--- |
+| **Fast Learner & Course Lookup** | Dictionary (`dict`) | Instant lookup |
+| **Prevent Duplicate Enrollments** | Set (`set`) | Unique values |
+| **Course Prerequisite Path** | Graph (`dict`) + BFS (`deque`) | Path finding |
+| **Course Category Hierarchy** | Binary Search Tree (BST) | Sorted order |
+| **Peak 3-Day Batch Attendance** | List + Sliding Window | Window sum |
+| **Rank Learners by Score** | List + Sorting (`sorted`) | Score ranking |

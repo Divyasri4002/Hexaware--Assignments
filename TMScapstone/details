@@ -1,0 +1,89 @@
+Python Foundation Training – Capstone Project
+Project Name: Training Management System (TMS)
+1. Project Overview
+The objective of this capstone project is to design and plan a Training Management System (TMS) that helps training organisations manage learners, courses, batches, trainers, enrollments, attendance and assessment scores.
+Throughout the training, we will build this project step by step, applying Python programming, Data Structures, Algorithms, Agile methodology and JIRA.
+Note: The initial phase focuses on Python algorithms and data structures. Database integration and complete application development are not part of the current Phase 0 deliverables.
+2. Capstone Progress and Activities
+Day 1 – Phase 0: Problem Framing (Part 1)
+Technology: Python
+Activities:
+Implement Linear Search and Binary Search.
+Implement sorting algorithms.
+Identify duplicate learner records using Sets.
+Process learner records and assessment scores.
+Analyse time and space complexity.
+Deliverables:
+Working Python implementations.
+Lab solutions.
+Complexity justification note.
+Day 2 – Phase 0: Problem Framing (Part 2)
+Technology: Python
+Activities:
+Implement Binary Search Tree (BST).
+Perform Inorder, Preorder and Postorder traversals.
+Implement hashing and dictionary operations.
+Represent course prerequisites using graphs.
+Implement BFS and DFS.
+Practise Two-Pointer and Sliding Window techniques.
+Business Problem Analysis:
+Identify the following TMS entities:
+Learner
+Course
+Batch
+Trainer
+Enrollment
+Attendance
+Assessment_Score
+Prepare an algorithm and data-structure decision table for the major TMS operations.
+Deliverables:
+TMS business problem statement.
+Entity list.
+Algorithm/Data Structure decision table.
+Day 3 – Capstone Sprint 0: Planning (Part 1)
+Technology: Agile, Scrum and JIRA
+Objective: Convert the TMS business requirements into a prioritised and estimated Product Backlog.
+Activities:
+Write the Product Vision statement.
+Create the Product Backlog using the Day 2 problem statement.
+Identify Epics and Features.
+Break Epics into User Stories.
+Write User Stories using:
+As a [role], I want [goal], so that [benefit].
+Apply INVEST criteria to user stories.
+Write Acceptance Criteria using Given/When/Then.
+Define and agree on Definition of Ready (DoR) and Definition of Done (DoD).
+Prioritise backlog items using MoSCoW.
+Estimate stories using Fibonacci Story Points.
+Participate in Planning Poker.
+Create the TMS Scrum project and publish the backlog on the JIRA board.
+Deliverable:
+TMS Product Vision.
+Prioritised Product Backlog.
+Epics, Features and User Stories.
+Acceptance Criteria.
+DoR and DoD.
+Story Point estimates.
+Live JIRA board.
+3. Suggested TMS Functional Modules
+The following modules will help organise the project requirements:
+Epic	Functional Area
+Learner Management	Register, search and update learner details
+Course Management	Manage courses and categories
+Batch Management	Create batches and assign trainers
+Enrollment Management	Enroll learners into courses and batches
+Attendance Management	Record and track daily attendance
+Assessment Management	Record scores and generate performance reports
+These modules will be used to create Features and User Stories during the Day 3 workshop.
+4. Expected Capstone Outcome by End of Day 3
+By the end of Day 3, each candidate/team should have:
+Completed the Python algorithm and data-structure exercises from Days 1 and 2.
+Defined the TMS business problem and entities.
+Prepared the algorithm/data-structure decision table.
+Created the TMS Product Vision.
+Created and prioritised the Product Backlog.
+Written User Stories and Acceptance Criteria.
+Defined DoR and DoD.
+Estimated stories using Story Points.
+Published the backlog on a JIRA Scrum board.
+Important: The objective is to understand how a real-world software project moves from problem identification and technical analysis to Agile planning. We will use the same TMS project throughout the capstone activities.
