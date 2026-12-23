@@ -1,0 +1,34 @@
+PROJECT: TRAINING MANAGEMENT SYSTEM (TMS)
+
+1. PROBLEM STATEMENT
+
+The Training Management System is designed to manage learners, courses, batches, trainers, enrollments, attendance and assessment scores.
+
+The system aims to simplify training operations, improve learner tracking and provide efficient access to training records.
+
+2. ENTITIES
+
+1. Learner
+2. Course
+3. Batch
+4. Trainer
+5. Enrollment
+6. Attendance
+7. Assessment_Score
+
+3. DECISION TABLE
+
+| Operation | Data Structure / Algorithm |
+|---|---|
+| Search learner | Dictionary / HashMap |
+| Course category management | BST |
+| Course prerequisites | Graph |
+| Duplicate enrollment detection | Set |
+| Rolling attendance average | Sliding Window |
+| Find a pair of scores | Two-Pointer |
+
+4. PROJECT OBJECTIVE
+
+Build an efficient Training Management System using appropriate data structures and algorithms.
+
+The system should support searching, sorting, enrollment validation, prerequisite management and learner performance analysis.

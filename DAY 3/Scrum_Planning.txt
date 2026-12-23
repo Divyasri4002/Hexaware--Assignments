@@ -1,0 +1,77 @@
+================================================================
+
+                     SCRUM PLANNING
+
+================================================================
+
+
+
+Definition of Ready (DoR)
+
+----------------------------------------------------------------
+
+- User story is clearly written.
+
+- Business requirement is understood.
+
+- Acceptance criteria are defined.
+
+- Dependencies are identified.
+
+- Priority is assigned.
+
+- Story points are estimated.
+
+
+
+Definition of Done (DoD)
+
+----------------------------------------------------------------
+
+- Development completed.
+
+- Code review completed.
+
+- Unit tests passed.
+
+- Acceptance criteria satisfied.
+
+- No critical defects remain.
+
+- Documentation updated.
+
+
+
+Sprint 1 Goal
+
+----------------------------------------------------------------
+
+Develop the basic learner and course management functionality
+
+to enable administrators to register learners, search learner
+
+records and create courses.
+
+
+
+Sprint 1 Backlog
+
+----------------------------------------------------------------
+
+Story                                                     Points
+
+----------------------------------------------------------------
+
+Register New Learner                                           5
+
+Search Learner by ID                                           3
+
+Create New Course                                              3
+
+Create New Training Batch                                      5
+
+----------------------------------------------------------------
+
+Total:                                                 16 points
+
+================================================================

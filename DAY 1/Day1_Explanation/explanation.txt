@@ -1,0 +1,50 @@
+1. Problem Understanding
+
+The TMS application needs algorithms to search learners, sort assessment scores, detect duplicate enrollments, calculate attendance and identify top-performing learners.
+
+2. Algorithms Used
+
+- Assignment 1: Linear Search
+- Assignment 2: Insertion Sort
+- Assignment 3: Set-based Duplicate Detection
+- Assignment 4: Iteration using For Loop
+- Assignment 5: Single Traversal
+
+3. Data Structures Used
+
+- List: Stores learner records.
+- Dictionary: Stores learner details.
+- Set: Stores unique enrollments.
+- Tuple: Represents an enrollment record.
+
+4. Complexity Analysis
+
+| Assignment | Time Complexity | Auxiliary Space |
+|---|---|---|
+| 1 | O(n) | O(k) |
+| 2 | O(n²) | O(n) |
+| 3 | O(n) expected | O(n) |
+| 4 | O(n) | O(n) |
+| 5 | O(n) | O(1) |
+
+5. Additional Questions
+
+Q1. Linear Search vs Binary Search?
+
+Linear Search checks elements one by one. Binary Search divides sorted data into two halves repeatedly.
+
+Q2. Why does Binary Search require sorted data?
+
+Because it eliminates half of the search space based on element comparisons.
+
+Q3. Stack vs Queue?
+
+Stack follows LIFO (Last In First Out). Queue follows FIFO (First In First Out).
+
+Q4. Why is Set useful for duplicate detection?
+
+A Set stores unique elements and provides average O(1) membership checking.
+
+Q5. O(n) vs O(n²)?
+
+O(n) grows linearly. O(n²) grows quadratically with input size.

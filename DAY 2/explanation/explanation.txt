@@ -1,0 +1,55 @@
+DAY 2 – PYTHON FOUNDATION TRAINING
+
+ASSIGNMENT 1: BINARY SEARCH TREE
+
+A BST is a tree data structure where smaller values are stored in the left subtree and larger values in the right subtree.
+
+Traversals:
+- Inorder: Left → Root → Right
+- Preorder: Root → Left → Right
+- Postorder: Left → Right → Root
+
+ASSIGNMENT 2: HASHING
+
+Hashing provides efficient data retrieval using keys.
+
+A dictionary stores learner IDs as keys and learner names as values.
+
+A Set stores only unique elements, making it useful for duplicate detection.
+
+Dictionary lookup: O(1) average.
+List lookup: O(n).
+
+ASSIGNMENT 3: GRAPHS
+
+A graph represents relationships between entities.
+
+Adjacency List:
+Stores neighbouring vertices for each vertex.
+
+Adjacency Matrix:
+Uses a two-dimensional matrix to represent connections.
+
+BFS:
+Explores level by level using a Queue.
+
+DFS:
+Explores deeply before backtracking using recursion or a Stack.
+
+ASSIGNMENT 4: TWO POINTER
+
+Uses two indices to search for a pair of elements.
+
+For sorted data:
+- If sum is smaller than target, move left pointer forward.
+- If sum is larger than target, move right pointer backward.
+- If equal, the pair is found.
+
+ASSIGNMENT 5: SLIDING WINDOW
+
+Maintains a fixed-size window over a list.
+
+Instead of calculating the entire sum repeatedly:
+Subtract the outgoing element and add the incoming element.
+
+This reduces the time complexity to O(n).

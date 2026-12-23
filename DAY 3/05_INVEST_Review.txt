@@ -1,0 +1,28 @@
+# Training Management System (TMS) – Agile Backlog
+
+## INVEST Criteria
+
+| Letter | Meaning | TMS Application |
+| :--- | :--- | :--- |
+| **I** | Independent | Stories can be developed separately |
+| **N** | Negotiable | Requirements can be discussed |
+| **V** | Valuable | Each story provides business value |
+| **E** | Estimable | Development effort can be estimated |
+| **S** | Small | Stories fit within a sprint |
+| **T** | Testable | Acceptance criteria verify completion |
+
+## User Stories
+
+| Story | Priority | Points |
+| :--- | :--- | :---: |
+| Register New Learner | Must Have | 5 |
+| Search Learner by ID | Must Have | 3 |
+| Create New Course | Must Have | 3 |
+| Update Existing Course | Should Have | 3 |
+| Create New Training Batch | Must Have | 5 |
+| Assign Trainer to Batch | Should Have | 3 |
+| Enroll Learner in Course | Must Have | 5 |
+| View Learner Enrollments | Should Have | 3 |
+| Record Learner Attendance | Must Have | 5 |
+| Record Assessment Score | Should Have | 3 |
+| **Total** | | **38** |
